@@ -1,6 +1,6 @@
-version=0.8.1
-archivo=FORGE-0.8.1.exe
-sha256=cc7d6df7887d678b372cb1b6f6859756406bd19363ed67d4d7ea3ac4ec202f8a
+version=0.9.0
+archivo=FORGE-0.9.0.exe
+sha256=50260b1bb0b28f681e7d5ea05e20e28a5ec299dd0ba3ad49ee37ecf23b5ffc43
 minima=0.5.2
-notas=El pendrive de BIOS pasa a ser una aplicación aparte, FORGE BIOS. FORGE vuelve a sus pestañas de siempre. Términos versión 7.
-firma=zoNAe+Nu3pRxS0UbocntQMWQbh1tOfgQmlS6MIOLrXrqcYfcd+Sow6RKIF9KYUA2/r8EpAA4U88zjx1nLovCVA==
+notas=Pestaña Descargas: instaladores oficiales de WinRAR (prueba), Microsoft 365, 7-Zip y LibreOffice, bajados del sitio de cada fabricante y con la firma verificada.
+firma=g8GLMXfSPUKajX4AtJxlpl5B/Zt2sITch7p3vQPcX/qdKqo6pzOXN0NoA69ZGVA4M1hojMCJ7jBJChKTvNn9aQ==
