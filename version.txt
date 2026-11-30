@@ -1,6 +1,6 @@
-version=0.9.0
-archivo=FORGE-0.9.0.exe
-sha256=50260b1bb0b28f681e7d5ea05e20e28a5ec299dd0ba3ad49ee37ecf23b5ffc43
+version=0.9.1
+archivo=FORGE-0.9.1.exe
+sha256=6398667f84d779f452d0620b360689ba3597334873bffee8b1c65cfb6c5486b3
 minima=0.5.2
-notas=Pestaña Descargas: instaladores oficiales de WinRAR (prueba), Microsoft 365, 7-Zip y LibreOffice, bajados del sitio de cada fabricante y con la firma verificada.
-firma=g8GLMXfSPUKajX4AtJxlpl5B/Zt2sITch7p3vQPcX/qdKqo6pzOXN0NoA69ZGVA4M1hojMCJ7jBJChKTvNn9aQ==
+notas=RGB: opción nueva en Optimización que vuelve a activar los servicios y programas de RGB y recupera lo que haya borrado la limpieza. La limpieza ya no saca Dragon Center, AI Suite, App Center ni otros programas de RGB, ni borra WinRing0 si hay un programa de RGB.
+firma=zEYreZqT6lEDD165rGB+VmQQ8S6u32CZZHvWSunYtq4HlcQJRqwB8i2+dsHdlNmhozZlba0BC2mOJo6TY14rvw==
