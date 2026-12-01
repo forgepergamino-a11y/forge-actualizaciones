@@ -1,6 +1,6 @@
-version=0.10.0
-archivo=FORGE-0.10.0.exe
-sha256=60ad69477d0629ea400e3c7f48afc0fb9864701e8e0b172887bcfcfb4eda2dfb
+version=0.10.1
+archivo=FORGE-0.10.1.exe
+sha256=4d708312623562b31de0c6b42485099bc4e9a5736d1beab3e081dbf57174cb0f
 minima=0.5.2
-notas=RGB: pestaña nueva para manejar las luces de la mother, la RAM, la placa de video, los ventiladores y los periféricos con OpenRGB oficial (se baja aparte del sitio oficial). Paletas, efectos, brillo, apagar todo y arrancar con los colores al prender la PC. Avisa si la Iluminación dinámica de Windows pisa los colores.
-firma=+ZxjYZMVo8ASH1vem8WF1FCla8SqvdKLEDQiWdmtR3pW8N1ucHzkGyPxBf22BIAFk+RoFuxyf2K8n+BSGM+HtQ==
+notas=RGB: si OpenRGB no maneja la mother, FORGE lo dice con el modelo y qué usar (en varias MSI B650M, MSI Center). Espera más cuando no aparece nada, suma lo que aparece después y guarda un diagnóstico de luces.
+firma=yfxE/0sSOm1HnVI8CFrriwcr/9l1PQ6BBteEcd4JJiIvIRa2io3ays27YYklc6xceCg03B787Uc+UPcdQBFj8g==
