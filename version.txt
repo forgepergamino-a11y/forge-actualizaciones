@@ -1,6 +1,6 @@
-version=0.9.1
-archivo=FORGE-0.9.1.exe
-sha256=6398667f84d779f452d0620b360689ba3597334873bffee8b1c65cfb6c5486b3
+version=0.10.0
+archivo=FORGE-0.10.0.exe
+sha256=60ad69477d0629ea400e3c7f48afc0fb9864701e8e0b172887bcfcfb4eda2dfb
 minima=0.5.2
-notas=RGB: opción nueva en Optimización que vuelve a activar los servicios y programas de RGB y recupera lo que haya borrado la limpieza. La limpieza ya no saca Dragon Center, AI Suite, App Center ni otros programas de RGB, ni borra WinRing0 si hay un programa de RGB.
-firma=zEYreZqT6lEDD165rGB+VmQQ8S6u32CZZHvWSunYtq4HlcQJRqwB8i2+dsHdlNmhozZlba0BC2mOJo6TY14rvw==
+notas=RGB: pestaña nueva para manejar las luces de la mother, la RAM, la placa de video, los ventiladores y los periféricos con OpenRGB oficial (se baja aparte del sitio oficial). Paletas, efectos, brillo, apagar todo y arrancar con los colores al prender la PC. Avisa si la Iluminación dinámica de Windows pisa los colores.
+firma=+ZxjYZMVo8ASH1vem8WF1FCla8SqvdKLEDQiWdmtR3pW8N1ucHzkGyPxBf22BIAFk+RoFuxyf2K8n+BSGM+HtQ==
